@@ -1,6 +1,6 @@
 import type { DashboardApi, Owner, Page } from '@/types/api'
 
-const BASE_URL = (import.meta.env.VITE_API_URL || '/api').replace(/\/$/, '')
+const BASE_URL = (import.meta.env.VITE_API_URL || 'https://my-court-api.onrender.com').replace(/\/$/, '')
 export const SESSION_EXPIRED = 'my-court:session-expired'
 let pendingRefresh: Promise<boolean> | undefined
 
